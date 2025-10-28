@@ -1,0 +1,22 @@
+SP3: Stark_1D_23110700.sp3
+Satellite: C06
+Order (degree): 9
+Native dt [s]: 900.0
+Guard [s]: 4500.0
+Safe interval [s-of-day]: [4500.0, 81000.0]
+
+--- LOO position error (meters) ---
+samples: 86
+RMS: 0.000850
+Mean: 0.000778
+Max: 0.001641
+Early RMS: 0.000717 | Mid RMS: 0.000911 | Late RMS: 0.000902
+Комментарий: близость RMS по третям суток подтверждает равномерность ошибки внутри guard.
+
+--- Speed method agreement (|v|, m/s) ---
+Интерполяционная скорость берётся как аналитическая производная лагранжевого интерполянта.
+Эталонная скорость — 5-точечная центральная разность по позициям SP3 (O(Δt^4)).
+samples: 86
+RMS(|v_interp|-|v_native|): 0.009364
+Mean diff: 0.009181
+Max |diff|: 0.012642
